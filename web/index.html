@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TrainMaxxing – Verspätungsatlas</title>
+    <meta name="description" content="Wo und welche Züge der Deutschen Bahn notorisch verspätet sind – Karte und Ranglisten." />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <h1>TrainMaxxing</h1>
+        <span class="sub">Verspätungsatlas</span>
+        <span id="period" class="muted"></span>
+      </div>
+      <div class="controls">
+        <div class="seg" id="cat-control" role="radiogroup" aria-label="Zugkategorie"></div>
+        <div class="seg" id="metric-control" role="radiogroup" aria-label="Kennzahl"></div>
+      </div>
+      <div class="controls filters">
+        <div class="seg small" id="wd-control" role="radiogroup" aria-label="Wochentag"></div>
+        <div class="seg small" id="band-control" role="radiogroup" aria-label="Tageszeit (Uhr)"></div>
+      </div>
+    </header>
+    <main class="layout">
+      <section class="map-wrap">
+        <div id="map"></div>
+        <div class="legend" id="legend"></div>
+      </section>
+      <aside class="side">
+        <div class="kpis" id="kpis"></div>
+        <nav class="tabs" id="tabs" role="tablist"></nav>
+        <div class="list-tools">
+          <div class="seg small" id="order-control" role="radiogroup" aria-label="Reihenfolge"></div>
+          <input id="search" type="search" placeholder="Filtern …" aria-label="Liste filtern" />
+        </div>
+        <p class="note" id="list-note"></p>
+        <ol class="list" id="list"></ol>
+        <footer class="sources" id="sources"></footer>
+      </aside>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

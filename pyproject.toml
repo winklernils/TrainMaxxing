@@ -1,0 +1,26 @@
+[project]
+name = "trainmaxxing"
+version = "0.1.0"
+description = "Verspätungsatlas und Sparpreis-Planer für die Deutsche Bahn"
+readme = "README.md"
+authors = [
+    { name = "Nils Winkler" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "duckdb>=2.0.1",
+    "huggingface-hub>=2.5.0",
+    "pyarrow>=26.0.1",
+]
+
+[project.scripts]
+trainmaxxing-build = "trainmaxxing.build:main"
+
+[build-system]
+requires = ["uv_build>=0.11.1,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
